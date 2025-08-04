@@ -1,0 +1,134 @@
+C:\Users\lenovo\source\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.WebFormsUI.exe.config
+C:\Users\lenovo\source\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.WebFormsUI.exe
+C:\Users\lenovo\source\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.WebFormsUI.pdb
+C:\Users\lenovo\source\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.csproj.AssemblyReference.cache
+C:\Users\lenovo\source\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.LunaModelUydu.resources
+C:\Users\lenovo\source\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.Properties.Resources.resources
+C:\Users\lenovo\source\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.csproj.GenerateResource.cache
+C:\Users\lenovo\source\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\source\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.exe
+C:\Users\lenovo\source\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.pdb
+C:\Users\lenovo\source\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.Entities.dll
+C:\Users\lenovo\source\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.Entities.pdb
+C:\Users\lenovo\source\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaMode.366A1854.Up2Date
+C:\Users\lenovo\source\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\CircularProgressBar.dll
+C:\Users\lenovo\source\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\WinFormAnimation.dll
+C:\Users\lenovo\source\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\CircularProgressBar.xml
+C:\Users\lenovo\source\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.Business.dll
+C:\Users\lenovo\source\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.Business.pdb
+E:\USB Drive\Emircan\Visual Studio\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.WebFormsUI.exe.config
+E:\USB Drive\Emircan\Visual Studio\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.WebFormsUI.exe
+E:\USB Drive\Emircan\Visual Studio\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.WebFormsUI.pdb
+E:\USB Drive\Emircan\Visual Studio\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\CircularProgressBar.dll
+E:\USB Drive\Emircan\Visual Studio\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.Business.dll
+E:\USB Drive\Emircan\Visual Studio\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.Entities.dll
+E:\USB Drive\Emircan\Visual Studio\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\WinFormAnimation.dll
+E:\USB Drive\Emircan\Visual Studio\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.Business.pdb
+E:\USB Drive\Emircan\Visual Studio\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.Entities.pdb
+E:\USB Drive\Emircan\Visual Studio\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\CircularProgressBar.xml
+E:\USB Drive\Emircan\Visual Studio\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.csproj.AssemblyReference.cache
+E:\USB Drive\Emircan\Visual Studio\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.LunaModelUydu.resources
+E:\USB Drive\Emircan\Visual Studio\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.Properties.Resources.resources
+E:\USB Drive\Emircan\Visual Studio\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.csproj.GenerateResource.cache
+E:\USB Drive\Emircan\Visual Studio\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.csproj.CoreCompileInputs.cache
+E:\USB Drive\Emircan\Visual Studio\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaMode.366A1854.Up2Date
+E:\USB Drive\Emircan\Visual Studio\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.exe
+E:\USB Drive\Emircan\Visual Studio\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.pdb
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.WebFormsUI.exe.config
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.WebFormsUI.exe
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.WebFormsUI.pdb
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\CircularProgressBar.dll
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\WinFormAnimation.dll
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\CircularProgressBar.xml
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.csproj.AssemblyReference.cache
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.LunaModelUydu.resources
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.Properties.Resources.resources
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.csproj.GenerateResource.cache
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.csproj.CoreCompileInputs.cache
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaMode.366A1854.Up2Date
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.exe
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.pdb
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\EntityFramework.dll
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\GMap.NET.Core.dll
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\GMap.NET.WindowsForms.dll
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\GMap.NET.WindowsPresentation.dll
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\Newtonsoft.Json.dll
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Data.SqlClient.dll
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Data.SQLite.dll
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\EntityFramework.xml
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\Newtonsoft.Json.xml
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Data.SqlClient.xml
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Data.SQLite.xml
+C:\Users\MUCAHIT\Desktop\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.csproj.AssemblyReference.cache
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.LunaModelUydu.resources
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.Properties.Resources.resources
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.csproj.GenerateResource.cache
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.csproj.CoreCompileInputs.cache
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.exe
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.pdb
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.WebFormsUI.exe.config
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.WebFormsUI.exe
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.WebFormsUI.pdb
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\CircularProgressBar.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\EntityFramework.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\GMap.NET.Core.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\GMap.NET.WindowsForms.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\GMap.NET.WindowsPresentation.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\Newtonsoft.Json.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Data.SqlClient.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Data.SQLite.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\WinFormAnimation.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\CircularProgressBar.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\EntityFramework.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\Newtonsoft.Json.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Data.SqlClient.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Data.SQLite.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaMode.366A1854.Up2Date
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\ClosedXML.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\ClosedXML.Parser.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\ExcelNumberFormat.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\RBush.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\SixLabors.Fonts.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Buffers.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Memory.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\ClosedXML.pdb
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\ClosedXML.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\ClosedXML.Parser.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\ExcelNumberFormat.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\RBush.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\SixLabors.Fonts.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Buffers.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Memory.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\AForge.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\AForge.Video.DirectShow.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\AForge.Video.dll
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\AForge.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\AForge.Video.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\AForge.Video.DirectShow.xml
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.exe.config
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.WebFormsUI.exe.manifest
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\bin\Debug\LunaModelUydu.WebFormsUI.application
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.exe.manifest
+C:\Users\MUCAHIT\Desktop\EMİRCAN\repos\LunaModelUydu\LunaModelUydu.WebFormsUI\obj\Debug\LunaModelUydu.WebFormsUI.application
